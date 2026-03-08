@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Baked Bites - Google Maps Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Material Icons for UI replication -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <!-- Top Search Bar -->
+        <div class="search-bar">
+            <div class="search-input-wrapper">
+                <span class="material-icons search-icon">search</span>
+                <input type="text" value="Baked Bites – Premium Desserts || H" readonly>
+                <span class="material-icons close-icon">close</span>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <div class="tab">Overview</div>
+            <div class="tab">Menu</div>
+            <div class="tab active">Reviews</div>
+            <div class="tab">Photos</div>
+            <div class="tab">About</div>
+        </div>
+
+        <!-- Review Summary Section -->
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Review summary</h2>
+                <span class="material-icons" style="color: #5f6368; font-size: 20px;">info_outline</span>
+            </div>
+
+            <div class="review-summary">
+                <div class="bars-container">
+                    <div class="bar-row">
+                        <span class="bar-number">5</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 95%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-number">4</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 10%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-number">3</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 5%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-number">2</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 2%;"></div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <span class="bar-number">1</span>
+                        <div class="bar-track">
+                            <div class="bar-fill" style="width: 3%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="score-container">
+                    <div class="score-big">4.9</div>
+                    <div class="score-stars">★★★★★</div>
+                    <a href="#" class="score-count">1,033 reviews</a>
+                </div>
+            </div>
+
+            <!-- Quote Snippets -->
+            <div class="review-quotes">
+                <div class="quote-item">
+                    <div class="quote-avatar"><img src="https://ui-avatars.com/api/?name=User+One&background=random"
+                            alt="avatar"></div>
+                    <div class="quote-text">
+                        "So I have ordered freshly baked <strong>Cinnamon Rolls</strong> with <strong>Cream
+                            Cheese</strong> Glaze."
+                    </div>
+                </div>
+                <div class="quote-item">
+                    <div class="quote-avatar"><img src="https://ui-avatars.com/api/?name=Cat&background=ccc"
+                            alt="avatar"></div>
+                    <div class="quote-text">
+                        "Super tasty and soft <strong>cheesecake</strong> with the right sweetness and crunchy
+                        <strong>crust</strong>."
+                    </div>
+                </div>
+                <div class="quote-item">
+                    <div class="quote-avatar letter">N</div>
+                    <div class="quote-text">
+                        "The <strong>quality</strong> of the <strong>work</strong> is exceptional, and the
+                        <strong>service</strong> is top-notch."
+                    </div>
+                </div>
+            </div>
+
+            <button class="write-review-btn">
+                <span class="material-icons">rate_review</span> Write a review
+            </button>
+        </div>
+
+        <!-- Reviews Section -->
+        <div class="section-container">
+            <div class="reviews-actions">
+                <h2 class="section-title">Reviews</h2>
+                <div class="action-buttons">
+                    <button class="btn-icon"><span class="material-icons"
+                            style="font-size: 18px;">search</span></button>
+                    <button class="btn-icon"><span class="material-icons" style="font-size: 18px;">sort</span>
+                        Sort</button>
+                </div>
+            </div>
+
+            <div class="filter-chips">
+                <div class="chip active"><span class="material-icons" style="font-size: 16px;">check</span> All</div>
+                <div class="chip">chocolate truffle cake 20</div>
+                <div class="chip">cheesecake 104</div>
+                <div class="chip">macarons 40</div>
+                <div class="chip">red velvet cake 31</div>
+                <div class="chip">+6</div>
+            </div>
+
+            <!-- Review List -->
+            <div class="review-list">
+
+                <!-- Review: Ari anna -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">A</div>
+                            <div class="reviewer-details">
+                                <span class="reviewer-name">Ari anna</span>
+                                <span class="reviewer-stats">2 reviews • 2 photos</span>
+                            </div>
+                        </div>
+                        <span class="material-icons" style="color: #5f6368;">more_vert</span>
+                    </div>
+                    <div class="review-meta">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-date">2 months ago</span>
+                    </div>
+                    <div class="review-body">
+                        Absolutely loved the macarons! 💕 You can really tell they're made with a lot of care and
+                        attention to detail. The packaging was neat and pretty, and everything tasted super fresh.
+                        Definitely one of the best home-baked macarons I've had. Can't wait to order again! <span
+                            class="more-link">...</span>
+                    </div>
+                    <div class="photos-grid">
+                        <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=300&h=300"
+                            alt="Box">
+                        <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=300&h=300"
+                            alt="Macarons" style="filter: hue-rotate(180deg);">
+                    </div>
+                    <div class="owner-response">
+                        <div class="owner-header">
+                            <span class="owner-title">Response from the owner</span>
+                            <span class="owner-date">a week ago</span>
+                        </div>
+                        <div class="owner-text">
+                            So happy to hear you absolutely loved the macarons! It means a lot to know that the care and
+                            attention to detail shines through, and that you found the packaging neat and the taste
+                            super fresh. ... <span style="color: #1a73e8; font-weight: 500;">More</span>
+                        </div>
+                    </div>
+                    <div class="review-footer">
+                        <button class="action-btn"><span class="material-icons">thumb_up_off_alt</span> Like</button>
+                        <button class="action-btn"><span class="material-icons">share</span> Share</button>
+                    </div>
+                </div>
+
+                <!-- Review: shamroz shaikh -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar"><img
+                                    src="https://ui-avatars.com/api/?name=S+S&background=random" alt="S"></div>
+                            <div class="reviewer-details">
+                                <span class="reviewer-name">shamroz shaikh</span>
+                                <span class="reviewer-stats">3 reviews • 3 photos</span>
+                            </div>
+                        </div>
+                        <span class="material-icons" style="color: #5f6368;">more_vert</span>
+                    </div>
+                    <div class="review-meta">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-date">5 months ago</span>
+                    </div>
+                    <div class="review-body">
+                        I ordered cupcakes from overseas, and I am thrilled to say that they exceeded my expectations in
+                        both appearance and taste. The attention to detail was impressive, and the flavor was absolutely
+                        delightful. Highly recommend! <span style="color: #1a73e8; font-weight: 500;">More</span>
+                    </div>
+                    <div class="photos-grid three-col">
+                        <div class="three-col-top">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=300"
+                                style="flex: 1;" alt="Cake">
+                            <div class="three-col-right">
+                                <img src="https://images.unsplash.com/photo-1596803244618-8dbee441d70b?auto=format&fit=crop&w=200"
+                                    alt="Cupcakes">
+                                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=200"
+                                    alt="Cupcakes">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-footer">
+                        <button class="action-btn"><span class="material-icons">thumb_up_off_alt</span> Like</button>
+                        <button class="action-btn"><span class="material-icons">share</span> Share</button>
+                    </div>
+                </div>
+
+                <!-- Review: juweriya shaikh -->
+                <div class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar"><img
+                                    src="https://ui-avatars.com/api/?name=J+S&background=random" alt="J"></div>
+                            <div class="reviewer-details">
+                                <span class="reviewer-name">juweriya shaikh</span>
+                                <span class="reviewer-stats">Local Guide • 42 reviews • 6 photos</span>
+                            </div>
+                        </div>
+                        <span class="material-icons" style="color: #5f6368;">more_vert</span>
+                    </div>
+                    <div class="review-meta">
+                        <span class="stars">★★★★★</span>
+                        <span class="review-date">4 months ago</span>
+                    </div>
+                    <div class="review-body">
+                        The cake was just mouth melting I was just amazed by the taste. It was strawberry chocolate cake
+                        the sweet bitterness of dark chocolate and the sourness of the strawberries was just an
+                        explosion of flavours.The size of the cake was also ... <span
+                            style="color: #1a73e8; font-weight: 500;">More</span>
+                    </div>
+                    <div class="photos-grid">
+                        <img src="https://images.unsplash.com/photo-1557925923-a267f5f24da7?auto=format&fit=crop&w=300&h=200"
+                            alt="Cake">
+                    </div>
+                    <div class="review-footer">
+                        <button class="action-btn"><span class="material-icons">thumb_up_off_alt</span> 1</button>
+                        <button class="action-btn"><span class="material-icons">share</span> Share</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- End of App Container -->
+    </div>
+</body>
+
+</html>
